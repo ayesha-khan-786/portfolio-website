@@ -5,7 +5,7 @@ function App() {
 return (
     <>
      <div className ="container">
-        <img src="assets/b3.jpg" alt="Background Image" className='background-img'/>
+        <img src="assets/b2.jpg" alt="Background Image" className='background-img'/>
 
         <header>
           <div className="left">
@@ -28,6 +28,10 @@ return (
             <a href="#"><i className="fa-brands fa-instagram"></i></a>
           </div>
         </header>
+
+        <div className='blackhole-box'>
+            <video loop autoPlay muted plays-inline src="assets/blackhole.mp4" type='video/mp4'></video>
+        </div>
       
       </div>
     </>

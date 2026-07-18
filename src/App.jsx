@@ -16,8 +16,8 @@ return (
           <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#resume">Resume</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
@@ -33,7 +33,9 @@ return (
             <video loop autoPlay muted plays-inline src="assets/blackhole.mp4" type='video/mp4'></video>
         </div>
 
-        <section className='hero'>
+      {/* Home Section */}
+
+        <section className='hero' id='home'>
             <div className="hero-info">
               <div className="hero-info-title">
                 <i class="fa-brands fa-sketch"></i>
@@ -54,7 +56,9 @@ return (
             <div className="scroll-down"></div>
         </section>
 
-      <section className='about'>
+       {/* About Section */}
+
+      <section className='about' id="about">
         <div className='about-content'>
             <h2 className='heading'>About <span className='gradient'>Me</span></h2>
             <p>
@@ -71,9 +75,119 @@ return (
         </div>
       </section>
 
+      <section className='my-projects' id='projects'>
+          <h1 className='section-title'>My Projects 💻</h1>
+          <div className='project-card'>
+              <div className='project-img'>
+                <img src="assets\todo.png"></img>
+                {/* <div className="hover-sign"></div> */}
+              </div>
 
+              <div className="project-info">
+                <h2><span className='gradient'>Todo</span> App</h2>
+                
+                <p>A clean and responsive task management Todo App built with HTML, CSS and JavaScript. Features include adding 
+                  and deleting task.
+                </p>
 
-        
+                <a href="https://ayesha-khan-786.github.io/todo-app">
+                <button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+              </div>
+          </div>
+              
+         {/* Project Section */}
+
+          <div className='project-card'>
+              <div className='project-img'>
+                <img src="assets\wanderlust.png"></img>
+              </div>
+
+              <div className="project-info">
+                <h2><span className='gradient'>Wanderlust</span> App</h2>
+                
+                <p>Full-Stack web application enabling end-to-end rental property management with robust CRUD operations.
+                </p>
+
+                <a href="https://wanderlust-project-9e7k.onrender.com/">
+                <button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+              </div>
+          </div>
+                
+          <div className='project-card'>
+              <div className='project-img'>
+                <img src="assets\talkai.png"></img>
+              </div>
+
+              <div className="project-info">
+                <h2><span className='gradient'>TalkAi</span> App</h2>
+                
+                <p>MERN based AI chatbot with secure authentication and Groq API integration. Deployed a fully responsive application on Render.
+                </p>
+
+                <a href="https://talkai-k24m.onrender.com/">
+                <button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+              </div>
+          </div>
+
+          <div className='project-card'>
+              <div className='project-img'>
+                <img src="assets\onestock.png"></img>
+              </div>
+
+              <div className="project-info">
+                <h2><span className='gradient'>OneStock</span> App</h2>
+                
+                <p>Full-stack stock tranding platform with user authentication and dashboard flow
+                </p>
+
+                <a href=""><button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+              </div>
+          </div>
+      </section>
+
+       {/* Skill Section */}
+       <section className='skills-section' id='skills'>
+          <h1 className='section-title'>
+              My Skills 🚀
+          </h1>
+
+          <div className="skills-box">
+            <img className='skills-image' src="assets/digital-brain.png" alt="skills-image" />
+
+            <div className="designer">
+              <h2 className='gradient'>Designer &nbsp;<i class="fa-solid fa-laptop"></i></h2>
+              <p>I am expertise in HTML, CSS, JavaScript, React, Node.js. My strength lies in blending aesthentics with 
+                functionality to create seamless user experiences.
+              </p>
+            </div>
+
+            <div className="coder">
+              <h2 className='gradient'>Coder &nbsp;<i class="fa-solid fa-code"></i></h2>
+              <p>
+                I'm skilled in HTML, CSS, JavaScript and frameworks like React and Node.js. I also have experience with database management 
+                using MongoDB.
+              </p>
+            </div>
+
+            <div className="slider" reverse="true" style={{
+              '--width' : '100px',
+              '--height': '100px',
+              '--quantity' : '9'
+            }}>
+              <div className="list">
+                <div className="item" style={{'--position' : '1'}}> <img src="assets/21.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '2'}}> <img src="assets/2.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '3'}}> <img src="assets/11.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '4'}}> <img src="assets/12.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '5'}}> <img src="assets/10.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '6'}}> <img src="assets/6.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '7'}}> <img src="assets/7.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '8'}}> <img src="assets/15.png" alt="slider-image" /> </div>
+                <div className="item" style={{'--position' : '9'}}> <img src="assets/16.webp" alt="slider-image" /> </div>
+              </div>
+            </div>
+          </div>
+       </section>
       
       </div>
     </>

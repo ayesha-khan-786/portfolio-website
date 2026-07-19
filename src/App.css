@@ -573,3 +573,109 @@ header ul li {
 .slider .item:hover {
   filter: grayscale(0);
 }
+
+/* Contact Section */
+
+.contact-section {
+  color: white;
+  width: 80%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  gap: 10%;
+  align-items: center;
+  position: relative;
+}
+
+.contact-section h1 {
+  position: absolute;
+  top: 15%;
+  left: 40%;
+  margin-left: 20%;
+  font-weight: 500;
+  font-size: 3rem;
+}
+
+.social-box {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-left: 20%;
+  margin-top: 60px;
+}
+
+.social-box a {
+  color: lightgray;
+  text-decoration: none;
+  font-size: 20px;
+  text-wrap: nowrap;
+}
+
+.social-box i {
+  color: #727fde;
+  font-size: 30px;
+  margin-right: 10px;
+}
+
+.social-icons a i{
+  color: white;
+  margin-top: 40px;
+  margin-left: 1rem;
+}
+
+
+.contact-box {
+  margin-top: 100px;
+}
+
+.contact-box p {
+  max-width: 400px;
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
+
+.contact-box input {
+  padding: 7.5px 30px;
+  background-color: lightgray;
+  color: #000;
+  width: 80%;
+  height: 30px;
+  border: none;
+  outline: none;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.contact-box button {
+  margin-top: 30px;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: 1px solid #727fde8e;
+  background-color: #2200493d;
+  box-shadow: 0 0 5px #727fde86;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  box-shadow: 0 0 15px #727fde86;
+  opacity: 0.7;
+}
+
+footer {
+  color: white;
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  right: -240px;
+  left: 0;
+  align-items: center;
+  justify-content: center;
+  height: 70px;
+  background-color: rgba(255, 255, 255, 0.128);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.356);
+  z-index: 999;
+}
+

@@ -1,7 +1,31 @@
 import { useState } from 'react'
 import './App.css'
+import emailjs from '@emailjs/browser'
+import { useRef } from 'react'
+
+const [success, setSuccess] = useState(false);
 
 function App() {
+
+  const form = useRef();
+
+  const sendEmail = (e) => {
+    e.preventDefault();
+
+    emailjs.sendForm(
+      'service_pke2dad',
+      'template_mwi01fb',
+      form.current,
+      'Tu_CrEFkLcrKL_AO5'
+    ).then(() => {
+      setSuccess(true);
+      e.target.reset();
+      setTimeout(() => setSuccess(false), 3000);
+    }).catch((error) => {
+      console.log(error);
+    });
+  };
+
 return (
     <>
      <div className ="container">
@@ -18,7 +42,6 @@ return (
             <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#resume">Resume</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
 
@@ -189,6 +212,54 @@ return (
           </div>
        </section>
       
+            {/* Contact Section */}
+          <section className='contact-section' id='contact'>
+              <h1 className='section-title'>Let's talk 💗</h1>
+
+              <div className="social-box">
+                <a href="#"><i class="fa-solid fa-phone"></i> +91 8*8*8*4*8*</a>
+                <a href="#"><i class="fa-brands fa-telegram"></i> ayesha_khan_786</a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/ayeshakhan61996</a>
+
+              <div className="social-icons">
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              </div>
+              </div>     
+
+              <div className="contact-box">
+                <p>
+                  Whether you are looking to build a new website, improve your existing platform, or bring a unique project to file. 
+                  I'm here to help.
+                </p>  
+                
+                <form ref={form} onSubmit={sendEmail}>
+                  <p>Full Name</p>
+                <input type="text" name="from_name" placeholder='Your Full Name'/>
+
+                <p>Email Address</p>
+                <input type="text" name="from_email" placeholder='Your Email'/>
+
+                <p>Your Message</p>
+                <input className='input-message' type="text" name="message" placeholder='Share Your Thoughts....'/>
+
+                {success && (
+                  <div className='success-msg'>
+                      Message sent Successfully!
+                  </div>
+                )}
+
+                <button type='submit'><i class="fa-solid fa-arrow-right-from-bracket"></i> Send Message</button>
+                </form>
+              </div>         
+          
+          </section>
+
+          <footer>
+            <h1>Copyright ©️ Ayesha, Made with 💖 by Ayesha Khan</h1>
+          </footer>
+
       </div>
     </>
   )

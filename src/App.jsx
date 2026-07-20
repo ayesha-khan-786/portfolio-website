@@ -2,8 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import emailjs from '@emailjs/browser'
 import { useRef } from 'react'
-
-const [success, setSuccess] = useState(false);
+import Sidebar from './Sidebar';
 
 function App() {
 
@@ -50,18 +49,21 @@ return (
             <a href="https://github.com/ayesha-khan-786"><i className="fa-brands fa-github"></i></a>
             <a href="#"><i className="fa-brands fa-instagram"></i></a>
           </div>
+
+          <Sidebar />
+
         </header>
 
         <div className='blackhole-box'>
-            <video loop autoPlay muted plays-inline src="assets/blackhole.mp4" type='video/mp4'></video>
+            <video loop autoPlay muted playsInline src="assets/blackhole.mp4" type='video/mp4'></video>
         </div>
 
       {/* Home Section */}
 
         <section className='hero' id='home'>
-            <div className="hero-info">
+            <div className="hero-info autoBlur">
               <div className="hero-info-title">
-                <i class="fa-brands fa-sketch"></i>
+                <i className="fa-brands fa-sketch"></i>
                  &nbsp;Full-stack Developer Portfolio
               </div>
               <br />
@@ -73,7 +75,7 @@ return (
             </div>
 
             <div className="hero-vid-box">
-              <video loop autoPlay muted plays-inline src="assets/hero-video.mp4" type='video/mp4'></video>
+              <video className='autoBlur' loop autoPlay muted playsInline src="assets/hero-video.mp4" type='video/mp4'></video>
             </div>
 
             <div className="scroll-down"></div>
@@ -83,7 +85,7 @@ return (
 
       <section className='about' id="about">
         <div className='about-content'>
-            <h2 className='heading'>About <span className='gradient'>Me</span></h2>
+            <h2 className='heading autoDisplay'>About <span className='gradient'>Me</span></h2>
             <p>
               I'm <span className='gradient'>Ayesha Khan</span> , a BBA(CA) 2nd year student with a strong passion for building things on the web.  <br></br>
               I specialize in the <span className='gradient'>MERN stack</span> (MongoDB, Express.js, React, Node,js) and have hands-on experience turning 
@@ -93,20 +95,22 @@ return (
             </p>
         </div>
 
-        <div class="about-img">
-            <img src="assets/img.jpeg" alt="About Image" />
+        <div className="about-img">
+            <img src="assets/myself.jpg" alt="About Image" />
         </div>
       </section>
 
+     {/* Project Section */}
+
       <section className='my-projects' id='projects'>
-          <h1 className='section-title'>My Projects 💻</h1>
+          <h1 className='section-title autoDisplay'>My Projects 💻</h1>
           <div className='project-card'>
               <div className='project-img'>
-                <img src="assets\todo.png"></img>
+                <img src="assets/todo.png"></img>
                 {/* <div className="hover-sign"></div> */}
               </div>
 
-              <div className="project-info">
+              <div className="project-info fadeInRight">
                 <h2><span className='gradient'>Todo</span> App</h2>
                 
                 <p>A clean and responsive task management Todo App built with HTML, CSS and JavaScript. Features include adding 
@@ -114,78 +118,76 @@ return (
                 </p>
 
                 <a href="https://ayesha-khan-786.github.io/todo-app">
-                <button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+                <button><i className="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
               </div>
           </div>
-              
-         {/* Project Section */}
 
           <div className='project-card'>
               <div className='project-img'>
-                <img src="assets\wanderlust.png"></img>
+                <img src="assets/wanderlust.png"></img>
               </div>
 
-              <div className="project-info">
+              <div className="project-info fadeInRight">
                 <h2><span className='gradient'>Wanderlust</span> App</h2>
                 
                 <p>Full-Stack web application enabling end-to-end rental property management with robust CRUD operations.
                 </p>
 
                 <a href="https://wanderlust-project-9e7k.onrender.com/">
-                <button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+                <button><i className="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
               </div>
           </div>
                 
           <div className='project-card'>
               <div className='project-img'>
-                <img src="assets\talkai.png"></img>
+                <img src="assets/talkai.png"></img>
               </div>
 
-              <div className="project-info">
+              <div className="project-info fadeInRight">
                 <h2><span className='gradient'>TalkAi</span> App</h2>
                 
                 <p>MERN based AI chatbot with secure authentication and Groq API integration. Deployed a fully responsive application on Render.
                 </p>
 
                 <a href="https://talkai-k24m.onrender.com/">
-                <button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+                <button><i className="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
               </div>
           </div>
 
           <div className='project-card'>
               <div className='project-img'>
-                <img src="assets\onestock.png"></img>
+                <img src="assets/onestock.png"></img>
               </div>
 
-              <div className="project-info">
+              <div className="project-info fadeInRight">
                 <h2><span className='gradient'>OneStock</span> App</h2>
                 
                 <p>Full-stack stock tranding platform with user authentication and dashboard flow
                 </p>
 
-                <a href=""><button><i class="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
+                <a href=""><button><i className="fa-solid fa-up-right-from-square"></i> &nbsp;Website</button></a>
               </div>
           </div>
       </section>
 
        {/* Skill Section */}
        <section className='skills-section' id='skills'>
-          <h1 className='section-title'>
+          <h1 className='section-title autoDisplay'>
               My Skills 🚀
           </h1>
 
           <div className="skills-box">
             <img className='skills-image' src="assets/digital-brain.png" alt="skills-image" />
 
-            <div className="designer">
-              <h2 className='gradient'>Designer &nbsp;<i class="fa-solid fa-laptop"></i></h2>
+            <div className="designer autoDisplay">
+              <h2 className='gradient'>Designer &nbsp;<i className="fa-solid fa-laptop"></i></h2>
               <p>I am expertise in HTML, CSS, JavaScript, React, Node.js. My strength lies in blending aesthentics with 
                 functionality to create seamless user experiences.
               </p>
             </div>
 
-            <div className="coder">
-              <h2 className='gradient'>Coder &nbsp;<i class="fa-solid fa-code"></i></h2>
+            <div className="coder autoDisplay">
+              <h2 className='gradient'>Coder &nbsp;<i className="fa-solid fa-code"></i></h2>
               <p>
                 I'm skilled in HTML, CSS, JavaScript and frameworks like React and Node.js. I also have experience with database management 
                 using MongoDB.
@@ -214,17 +216,17 @@ return (
       
             {/* Contact Section */}
           <section className='contact-section' id='contact'>
-              <h1 className='section-title'>Let's talk 💗</h1>
+              <h1 className='section-title autoDisplay'>Let's talk 💗</h1>
 
               <div className="social-box">
-                <a href="#"><i class="fa-solid fa-phone"></i> +91 8*8*8*4*8*</a>
-                <a href="#"><i class="fa-brands fa-telegram"></i> ayesha_khan_786</a>
-                <a href="#"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/ayeshakhan61996</a>
+                <a href="#"><i className="fa-solid fa-phone"></i> +91 8*8*8*4*8*</a>
+                <a href="#"><i className="fa-brands fa-telegram"></i> ayesha_khan_786</a>
+                <a href="#"><i className="fa-brands fa-linkedin"></i> linkedin.com/in/ayeshakhan61996</a>
 
               <div className="social-icons">
-                <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i className="fa-brands fa-youtube"></i></a>
+                <a href="#"><i className="fa-brands fa-facebook"></i></a>
+                <a href="#"><i className="fa-brands fa-twitter"></i></a>
               </div>
               </div>     
 
@@ -244,13 +246,8 @@ return (
                 <p>Your Message</p>
                 <input className='input-message' type="text" name="message" placeholder='Share Your Thoughts....'/>
 
-                {success && (
-                  <div className='success-msg'>
-                      Message sent Successfully!
-                  </div>
-                )}
-
-                <button type='submit'><i class="fa-solid fa-arrow-right-from-bracket"></i> Send Message</button>
+                
+                <button type='submit'><i className="fa-solid fa-arrow-right-from-bracket"></i> Send Message</button>
                 </form>
               </div>         
           

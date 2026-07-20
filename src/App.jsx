@@ -7,6 +7,7 @@ import Sidebar from './Sidebar';
 function App() {
 
   const form = useRef();
+  const [success, setSuccess] = useState(false);
 
   const sendEmail = (e) => {
     e.preventDefault();
@@ -249,6 +250,13 @@ return (
                 
                 <button type='submit'><i className="fa-solid fa-arrow-right-from-bracket"></i> Send Message</button>
                 </form>
+
+                {success && (
+                  <p style={{ color: 'lightgreen', marginTop: '10px', fontWeight: 'bold'}}>
+                    Message Sent Successfully!
+                  </p>
+                )}
+
               </div>         
           
           </section>
